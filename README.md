@@ -11,7 +11,7 @@ https://github.com/user-attachments/assets/48fb3e1d-cb70-43cf-9f0e-8664d51b49f3
 </p>
 
 <p align="center">
-  <a href="docs/A_Guide_to_Planet_Physics_Simulations.pdf"><b>Read the full guide (PDF)</b></a>
+  <a href="A_Guide_to_PLanet_Physics_simulations.pdf"><b>Read the full guide (PDF)</b></a>
 </p>
 
 ---
