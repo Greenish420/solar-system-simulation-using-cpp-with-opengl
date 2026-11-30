@@ -176,22 +176,11 @@ Try adding a planet, changing a mass, or giving a body a slightly different velo
 - **O(N²) force calculation**: fine for a handful of bodies, but it will not scale to thousands.
 - The grid is a visual analogy for gravity wells, not a physically exact simulation of general relativity.
 
-## Ideas for the future
-
-- [ ] Move rendering to modern OpenGL (VAOs, VBOs, GLSL shaders)
-- [ ] Fixed-timestep loop with an accumulator
-- [ ] Higher-order integrators (Velocity Verlet or RK4) and an energy-drift comparison
-- [ ] Orbit trails
-- [ ] Mouse-controlled camera and click-to-add planets
-- [ ] Collisions and merging
-- [ ] Barnes-Hut tree for large N
-
 ## Credits
 
 - Inspired by the videos and projects of **kavan**: [YouTube](https://youtube.com/@kevkev-70) · [Website](https://build.kavang.com)
 - Built with [GLFW](https://www.glfw.org/), [GLEW](https://glew.sourceforge.net/), and [GLM](https://github.com/g-truc/glm).
 
 ## Author
-
 **Suliman Ashraf Suliman Al Suweiti**
 Computer Science student · [GitHub: Greenish420](https://github.com/Greenish420)
