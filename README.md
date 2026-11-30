@@ -4,14 +4,10 @@ A real-time, N-body solar system simulation written from scratch in **C++ and Op
 
 No physics engine and no game engine: just vector math, a gravity loop, and OpenGL.
 
-<p align="center">
-
 https://github.com/user-attachments/assets/48fb3e1d-cb70-43cf-9f0e-8664d51b49f3
 
-</p>
-
 <p align="center">
-  <a href="A_Guide_to_PLanet_Physics_simulations.pdf"><b>Read the full guide (PDF)</b></a>
+  <a href="A%20Guide%20to%20PLanet%20Physics%20simulations.pdf"><b>Read the full guide (PDF)</b></a>
 </p>
 
 ---
@@ -27,7 +23,7 @@ https://github.com/user-attachments/assets/48fb3e1d-cb70-43cf-9f0e-8664d51b49f3
 
 ## How it works
 
-The project is documented in detail in the [guide](docs/A_Guide_to_Planet_Physics_Simulations.pdf). Here is the short version.
+The project is documented in detail in the [guide](A%20Guide%20to%20PLanet%20Physics%20simulations.pdf). Here is the short version.
 
 ### 1. Gravity and integration
 
@@ -129,6 +125,10 @@ g++ main.cpp -o sim.exe -std=c++11 -lglfw3 -lglew32 -lopengl32 -lgdi32
 
 > Exact flags can vary with your setup. If linking fails, check the library names and paths for your install.
 
+### Prebuilt binaries
+
+The repository also includes prebuilt binaries: `sim` (macOS) and `sim.exe` (Windows). If one doesn't start on your machine, build from source using the steps above.
+
 ## Configuration
 
 Everything interesting is tweakable at the top of `main.cpp` or in the `planets` list inside `main()`.
@@ -154,18 +154,16 @@ Try adding a planet, changing a mass, or giving a body a slightly different velo
 |------|------|--------|-------|
 | Sun | 4000 | 40 | Light source and dominant well |
 | Earth | 20 | 16 | Near-circular orbit |
-| Mars | 12 | 12 | Starts diagonally opposite |
+| Mars | 12 | 12 | Starts diagonally opposite Earth |
 | Saggar | 14 | 14 | Slightly inclined orbit |
 
 ## Project structure
 
 ```
 .
-├── main.cpp          # the entire simulation (engine, physics, rendering)
-├── docs/
-│   └── A_Guide_to_Planet_Physics_Simulations.pdf
-├── media/
-│   └── showcase.gif  # demo used in this README
+├── main.cpp                                  # the entire simulation (engine, physics, rendering)
+├── A Guide to PLanet Physics simulations.pdf # full documentation of the math and ideas
+├── sim / sim.exe                             # prebuilt binaries (macOS / Windows)
 └── README.md
 ```
 
@@ -178,6 +176,16 @@ Try adding a planet, changing a mass, or giving a body a slightly different velo
 - **O(N²) force calculation**: fine for a handful of bodies, but it will not scale to thousands.
 - The grid is a visual analogy for gravity wells, not a physically exact simulation of general relativity.
 
+## Ideas for the future
+
+- [ ] Move rendering to modern OpenGL (VAOs, VBOs, GLSL shaders)
+- [ ] Fixed-timestep loop with an accumulator
+- [ ] Higher-order integrators (Velocity Verlet or RK4) and an energy-drift comparison
+- [ ] Orbit trails
+- [ ] Mouse-controlled camera and click-to-add planets
+- [ ] Collisions and merging
+- [ ] Barnes-Hut tree for large N
+
 ## Credits
 
 - Inspired by the videos and projects of **kavan**: [YouTube](https://youtube.com/@kevkev-70) · [Website](https://build.kavang.com)
@@ -186,3 +194,4 @@ Try adding a planet, changing a mass, or giving a body a slightly different velo
 ## Author
 
 **Suliman Ashraf Suliman Al Suweiti**
+Computer Science student · [GitHub: Greenish420](https://github.com/Greenish420)
